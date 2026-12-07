@@ -1,0 +1,57 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Nardone Tree Redesign</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+
+</head><body><div class="note">Free redesign preview made for Nardone Tree Service. Not their official site.</div>
+
+<section class="band"><div class="wrap hero">
+  <div>
+    <h1>Nardone Tree Service</h1>
+    <p class="lead">Tree trimming, shaping, removal and stump grinding for Waltham and nearby towns.</p>
+    <div class="btns"><a class="btn hot" href="tel:+17818995996">Call now</a><a class="btn ghost" href="#quote">Get a free quote</a></div>
+    <div class="phone">(781) 899-5996</div>
+    <div class="stars"><b>★</b> 5.0 on Google · 31 reviews</div>
+  </div>
+  <div class="fig"><svg viewBox="0 0 400 400" aria-label="Badge">
+    <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#1f7a3d"/><stop offset="1" stop-color="#e07a1a"/></linearGradient></defs>
+    <circle cx="200" cy="200" r="180" fill="var(--pale)"/>
+    <circle cx="200" cy="200" r="150" fill="none" stroke="url(#g)" stroke-width="26" stroke-linecap="round" stroke-dasharray="700 943" transform="rotate(135 200 200)"/>
+    <circle cx="200" cy="200" r="112" fill="var(--bg)" stroke="var(--line)" stroke-width="2"/>
+    <text x="200" y="215" text-anchor="middle" font-family="Space Grotesk" font-size="54" font-weight="700" fill="var(--ink)">5.0</text>
+    <text x="200" y="252" text-anchor="middle" font-family="Inter" font-size="16" fill="var(--mute)">31 Google reviews</text>
+    <circle cx="310" cy="300" r="13" fill="#e07a1a"/>
+  </svg></div>
+</div></section>
+
+<section class="band pale"><div class="wrap">
+  <h2>What we do</h2>
+  <div class="grid">
+<div class="card"><h3>Tree trimming & shaping</h3><p>Healthy trees that look right.</p></div><div class="card"><h3>Bush & shrub trimming</h3><p>Clean shapes all around the house.</p></div><div class="card"><h3>Emergency tree removal</h3><p>Fallen or dangerous trees taken down fast.</p></div><div class="card"><h3>Stump grinding</h3><p>Stumps removed below ground level.</p></div><div class="card"><h3>Free estimates</h3><p>A clear price before work starts.</p></div><div class="card"><h3>Cleanup</h3><p>Every branch and chip hauled away.</p></div>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>Why customers pick us</h2>
+  <div class="why"><div><b>5.0 stars</b>Five stars on Google across 31 reviews.</div><div><b>Emergency help</b>Fast response when a tree comes down.</div><div><b>Local</b>Waltham-based.</div></div>
+</div></section>
+
+<section class="band pale" id="quote"><div class="wrap">
+  <h2>Get a free quote</h2>
+  <form id="f">
+    <label>Name<input id="n" required></label>
+    <label>Phone<input id="p" type="tel" required></label>
+    <label>Town<input id="t"></label>
+    <label>Service<select id="s"><option>Tree trimming & shaping</option><option>Bush & shrub trimming</option><option>Emergency tree removal</option><option>Stump grinding</option><option>Free estimates</option><option>Cleanup</option></select></label>
+    <label class="full">What's going on?<textarea id="m" rows="4"></textarea></label>
+    <button class="full" type="submit">Request my quote</button>
+    <p id="ok" class="full" hidden>Preview only: this form isn't connected yet. Once live, requests go straight to your phone.</p>
+  </form>
+</div></section>
+
+<footer class="band"><div class="wrap">Nardone Tree Service · (781) 899-5996 · Waltham, MA</div></footer>
+
+<script>{const f=document.getElementById('f');f.addEventListener('submit',e=>{e.preventDefault();document.getElementById('ok').hidden=false;});}</script>
+</body></html>
