@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>South Weymouth Plumbing &amp; Heating</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,500..900&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--slate:#123a5a;--slate2:#1f5078;--copper:#d9822b;--clap:#f4f7f9;--brick:#b03a2e;--sky:#dcebf5;--ink:#0f1e2b}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--clap);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif}
+a{color:inherit}
+h1,h2,h3{font-family:Archivo,sans-serif;font-stretch:78%;line-height:1;margin:0;letter-spacing:-.01em}
+.w{max-width:1180px;margin:0 auto;padding:0 max(5vw,18px)}
+.note{background:var(--ink);color:#cfd6da;font-size:13px;text-align:center;padding:7px 16px}
+/* top bar */
+.top{position:sticky;top:0;z-index:5;background:rgba(245,243,238,.96);backdrop-filter:blur(6px);border-bottom:1px solid #ddd8cd}
+.top .w{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+.logo{font-family:Archivo;font-stretch:75%;font-weight:900;font-size:26px;text-decoration:none;color:var(--slate)}
+.logo span{color:var(--copper)}
+.call{background:var(--copper);color:#fff;text-decoration:none;font-weight:600;padding:11px 18px;border-radius:6px;white-space:nowrap}
+.call:hover{background:#9f6130}
+/* hero: roof photo with ridge-line cut */
+.hero{position:relative;color:#fff;background:var(--slate) url("https://southweymouthplumbing.com/wp-content/uploads/2019/10/South-Weymouth-Plumbing-and-Heating-Truck.jpg") center/cover;clip-path:polygon(0 0,100% 0,100% 88%,50% 100%,0 88%)}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(26,34,40,.92) 30%,rgba(26,34,40,.45))}
+.hero .w{position:relative;padding-top:clamp(64px,11vw,130px);padding-bottom:clamp(110px,14vw,170px)}
+.hero h1{font-size:clamp(46px,8vw,104px);font-weight:900;max-width:11ch}
+.hero p{font-size:20px;max-width:34em;margin:22px 0 30px;color:#e4e9eb}
+.hero .btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:15px 24px;border-radius:6px;font-weight:600;text-decoration:none}
+.btn.cu{background:var(--copper);color:#fff}
+.btn.ol{border:2px solid #fff;color:#fff}
+.proof{display:flex;flex-wrap:wrap;gap:28px;margin-top:38px;font-size:15px;color:#cfd8dc}
+.proof b{display:block;font-family:Archivo;font-stretch:78%;font-size:34px;color:#fff;line-height:1}
+/* services with their photos */
+.sv{padding:90px 0 40px}
+.sv h2,.how h2,.area h2,.q h2{font-size:clamp(34px,5vw,56px);font-weight:800;color:var(--slate)}
+.sv .lead{max-width:40em;color:#4a565d;margin:14px 0 40px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.card{background:#fff;border:1px solid #e3ded3;border-radius:4px;overflow:hidden}
+.card img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;background:var(--sky)}
+.card div{padding:18px 20px 22px}
+.card h3{font-size:26px;font-weight:800;color:var(--slate);margin-bottom:6px}
+.card p{margin:0;color:#4a565d}
+.list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 22px;margin-top:26px;padding:0;list-style:none}
+.list li{padding:12px 0;border-top:2px solid var(--copper);font-weight:600;color:var(--slate)}
+/* how it works: a real sequence */
+.how{background:var(--slate);color:#e7ecee;padding:80px 0;margin-top:60px}
+.how h2{color:#fff}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:36px;counter-reset:s}
+.steps div{counter-increment:s;padding-top:18px;border-top:1px solid #56656e}
+.steps div::before{content:"Step " counter(s);display:block;color:var(--copper);font-weight:600;margin-bottom:6px}
+.steps h3{font-size:28px;color:#fff;margin-bottom:8px}
+/* area + gallery */
+.area{padding:80px 0}
+.area .two{display:grid;grid-template-columns:1fr 1.2fr;gap:44px;align-items:start}
+.towns{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.towns span{background:#fff;border:1px solid #ddd6c9;padding:7px 13px;border-radius:30px;font-weight:600;color:var(--slate2)}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.gal img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:3px;background:var(--sky)}
+.rev{margin-top:26px;padding:22px;background:#fff;border-left:5px solid var(--copper)}
+.rev b{font-family:Archivo;font-stretch:78%;font-size:40px;color:var(--slate)}
+/* quote */
+.q{background:var(--sky);padding:80px 0}
+.q .two{display:grid;grid-template-columns:1fr 1.1fr;gap:44px}
+form{display:grid;grid-template-columns:1fr 1fr;gap:14px;background:#fff;padding:26px;border-radius:4px}
+label{display:grid;gap:6px;font-weight:600;font-size:15px}
+input,select,textarea{font:16px "Source Sans 3",sans-serif;padding:12px;border:1px solid #c9cfd2;border-radius:4px;background:#fff;color:var(--ink)}
+.full{grid-column:1/-1}
+button{font:600 17px "Source Sans 3";background:var(--slate);color:#fff;border:0;border-radius:6px;padding:15px;cursor:pointer}
+#ok{color:var(--brick);font-weight:600;margin:0}
+footer{background:var(--ink);color:#aeb8bd;padding:34px 0;font-size:15px}
+footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px}
+.mcall{display:none}
+:focus-visible{outline:3px solid var(--copper);outline-offset:2px}
+@media(max-width:820px){
+ .grid,.steps,.list{grid-template-columns:1fr}
+ .area .two,.q .two{grid-template-columns:1fr}
+ form{grid-template-columns:1fr}
+ .top .call{display:none}
+ .mcall{display:block;position:fixed;left:12px;right:12px;bottom:12px;z-index:9;text-align:center;background:var(--copper);color:#fff;font-weight:700;padding:16px;border-radius:8px;text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+ body{padding-bottom:80px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="note">Free redesign preview made for South Weymouth Plumbing &amp; Heating by Bader. Not live, not indexed.</div>
+
+<header class="top"><div class="w">
+  <a class="logo" href="#">SOUTH WEYMOUTH<span> PLUMBING &amp; HEATING</span></a>
+  <a class="call" href="tel:+18572496286">Call 857-249-6286</a>
+</div></header>
+
+<section class="hero"><div class="w">
+  <h1>Plumbing and heating on the South Shore.</h1>
+  <p>Water heaters, boilers, gas piping, frozen pipes and full bathroom and kitchen remodels. Over 16 years of experience, residential and commercial.</p>
+  <div class="btns">
+    <a class="btn cu" href="#quote">Get a free quote</a>
+    <a class="btn ol" href="tel:+18572496286">857-249-6286</a>
+  </div>
+  <div class="proof"><div><b>4.9 ★</b>Google rating</div><div><b>78</b>Google reviews</div><div><b>16+</b>years experience</div></div>
+</div></section>
+
+<section class="sv"><div class="w">
+  <h2>What we do</h2>
+  <p class="lead">From a dripping faucet to a new boiler, one call covers it.</p>
+  <div class="grid"><div class="card"><img src="https://southweymouthplumbing.com/wp-content/uploads/2019/10/Shower-02.jpg" alt="Showers &amp; bathrooms by South Weymouth Plumbing &amp; Heating" loading="lazy"><div><h3>Showers &amp; bathrooms</h3><p>Showers, sinks, toilets and full bathroom remodels.</p></div></div><div class="card"><img src="https://southweymouthplumbing.com/wp-content/uploads/2019/10/Tankless-System-02.jpg" alt="Water heaters &amp; boilers by South Weymouth Plumbing &amp; Heating" loading="lazy"><div><h3>Water heaters &amp; boilers</h3><p>Tank and tankless water heaters, boilers and heating systems.</p></div></div><div class="card"><img src="https://southweymouthplumbing.com/wp-content/uploads/2019/10/South-Weymouth-Plumbing-and-Heating-Truck.jpg" alt="Residential &amp; commercial by South Weymouth Plumbing &amp; Heating" loading="lazy"><div><h3>Residential &amp; commercial</h3><p>Plumbing and heating for homes and businesses across the South Shore.</p></div></div></div>
+  <ul class="list"><li>Gas piping</li><li>Sump pumps</li><li>Frozen or broken pipes</li><li>Kitchen remodels</li><li>Sinks and toilets</li><li>Heating repair</li></ul>
+</div></section>
+
+<section class="how"><div class="w">
+  <h2>How it works</h2>
+  <div class="steps"><div><h3>Call or send a message</h3><p>Tell us what&#x27;s going on. Photos help us bring the right parts.</p></div><div><h3>Get a clear price</h3><p>We look at the job and tell you what it needs and what it costs.</p></div><div><h3>We fix it</h3><p>The work gets done right and the space is left clean.</p></div></div>
+</div></section>
+
+<section class="area"><div class="w two">
+  <div>
+    <h2>Where we work</h2>
+    <p>Serving the South Shore and Boston areas.</p>
+    <div class="towns"><span>South Weymouth</span><span>South Shore</span><span>Boston area</span></div>
+    <div class="rev"><b>4.9 ★</b> from 78 Google reviews.<br><a href="https://www.google.com/search?q=South+Weymouth+Plumbing+%26+Heating+reviews">Read them on Google</a></div>
+  </div>
+  
+</div></section>
+
+<section class="q" id="quote"><div class="w two">
+  <div>
+    <h2>Get a free quote</h2>
+    <p>Send the details and we'll get back to you. Prefer to talk? Call <a href="tel:+18572496286">857-249-6286</a>.</p>
+  </div>
+  <form id="f">
+    <label>Name<input id="n" required autocomplete="name"></label>
+    <label>Phone<input id="p" type="tel" required autocomplete="tel"></label>
+    <label>Town<input id="t"></label>
+    <label>What do you need?<select id="s"><option>Leak or broken pipe</option><option>Water heater</option><option>Boiler or heating</option><option>Bathroom remodel</option><option>Kitchen remodel</option><option>Gas piping</option><option>Other</option></select></label>
+    <label class="full">Details<textarea id="m" rows="4" placeholder="What&#x27;s happening, and where in the house?"></textarea></label>
+    <button class="full" type="submit">Send my request</button>
+    <p id="ok" class="full" hidden>Preview only: once live, this goes straight to South Weymouth Plumbing &amp; Heating's phone.</p>
+  </form>
+</div></section>
+
+<footer><div class="w"><span>South Weymouth Plumbing &amp; Heating · South Shore, MA</span><a href="tel:+18572496286">857-249-6286</a></div></footer>
+<a class="mcall" href="tel:+18572496286">Call for a free estimate</a>
+<script>document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();document.getElementById('ok').hidden=false;});</script>
+</body>
+</html>
