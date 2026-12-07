@@ -1,0 +1,44 @@
+
+/* VOICE everyday trade business, confident and warm
+   IDEA a service van's side panel: bold name, phone big, one promise
+   PICTURE a thermostat dial drawn large, half warm red / half cool blue
+   COLOUR white ground, ink #0f1720, heat #e07a1a, cool #1f7a3d, pale #eef3fa
+   TYPE Space Grotesk display + Inter text
+   LAYOUT laptop: name+phone+buttons left, dial right; phone: name, dial, buttons */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1118);--ink:light-dark(#0f1720,#eef2f7);--mute:light-dark(#4a5563,#a9b3c1);--heat:#e07a1a;--cool:#1f7a3d;--pale:light-dark(#eef3fa,#141c27);--line:light-dark(#dde3ea,#253041)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;margin:0}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.note{background:#111;color:#fff;font-size:13px;padding:8px max(5vw,16px);text-align:center}
+h1,h2{font-family:"Space Grotesk",system-ui,sans-serif;letter-spacing:-.02em;line-height:1.05;margin:0}
+h1{font-size:clamp(36px,5.4vw,60px)}
+h2{font-size:clamp(26px,3vw,36px);margin-bottom:18px}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:center}
+.lead{font-size:18px;color:var(--mute);max-width:34em;margin:16px 0 22px}
+.stars{font-weight:600;margin-top:14px}
+.stars b{color:var(--heat)}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:14px 22px;border-radius:10px;font-weight:600;text-decoration:none;min-height:44px}
+.hot{background:var(--heat);color:#fff}
+.ghost{border:2px solid var(--ink);color:var(--ink)}
+.phone{font-family:"Space Grotesk",sans-serif;font-size:clamp(26px,3vw,34px);font-weight:700;margin-top:18px;white-space:nowrap}
+.fig{position:relative;min-height:340px;aspect-ratio:1}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.pale{background:var(--pale)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:18px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:20px}
+.card h3{margin:0 0 6px;font-size:18px}
+.card p{margin:0;color:var(--mute)}
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(12em,1fr));gap:24px}
+.why div{border-top:3px solid var(--cool);padding-top:12px}
+.why b{display:block;font-family:"Space Grotesk",sans-serif;font-size:22px}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:760px}
+label{display:grid;gap:6px;font-weight:600;font-size:14px}
+input,select,textarea{font:16px Inter,sans-serif;padding:12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+.full{grid-column:1/-1}
+button{font:600 16px Inter,sans-serif;background:var(--cool);color:#fff;border:0;border-radius:10px;padding:14px;min-height:48px;cursor:pointer}
+#ok{font-weight:600;color:var(--cool)}
+footer{border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.fig{max-width:360px;margin:0 auto;width:100%}form{grid-template-columns:1fr}}
