@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Straight Plumbing &amp; Heating · South Shore</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,500..900&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--slate:#123a5a;--slate2:#1f5078;--copper:#d9822b;--clap:#f4f7f9;--brick:#b03a2e;--sky:#dcebf5;--ink:#0f1e2b}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--clap);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif}
+a{color:inherit}
+h1,h2,h3{font-family:Archivo,sans-serif;font-stretch:78%;line-height:1;margin:0;letter-spacing:-.01em}
+.w{max-width:1180px;margin:0 auto;padding:0 max(5vw,18px)}
+.note{background:var(--ink);color:#cfd6da;font-size:13px;text-align:center;padding:7px 16px}
+/* top bar */
+.top{position:sticky;top:0;z-index:5;background:rgba(245,243,238,.96);backdrop-filter:blur(6px);border-bottom:1px solid #ddd8cd}
+.top .w{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+.logo{font-family:Archivo;font-stretch:75%;font-weight:900;font-size:26px;text-decoration:none;color:var(--slate)}
+.logo span{color:var(--copper)}
+.call{background:var(--copper);color:#fff;text-decoration:none;font-weight:600;padding:11px 18px;border-radius:6px;white-space:nowrap}
+.call:hover{background:#9f6130}
+/* hero: roof photo with ridge-line cut */
+.hero{position:relative;color:#fff;background:var(--slate) url("https://images.squarespace-cdn.com/content/v1/6a9213a438094a3a4a2248a3/310ce8b4-dd4c-4561-915d-8600cd2c26ff/boiler.jpg") center/cover;clip-path:polygon(0 0,100% 0,100% 88%,50% 100%,0 88%)}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(26,34,40,.92) 30%,rgba(26,34,40,.45))}
+.hero .w{position:relative;padding-top:clamp(64px,11vw,130px);padding-bottom:clamp(110px,14vw,170px)}
+.hero h1{font-size:clamp(46px,8vw,104px);font-weight:900;max-width:11ch}
+.hero p{font-size:20px;max-width:34em;margin:22px 0 30px;color:#e4e9eb}
+.hero .btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:15px 24px;border-radius:6px;font-weight:600;text-decoration:none}
+.btn.cu{background:var(--copper);color:#fff}
+.btn.ol{border:2px solid #fff;color:#fff}
+.proof{display:flex;flex-wrap:wrap;gap:28px;margin-top:38px;font-size:15px;color:#cfd8dc}
+.proof b{display:block;font-family:Archivo;font-stretch:78%;font-size:34px;color:#fff;line-height:1}
+/* services with their photos */
+.sv{padding:90px 0 40px}
+.sv h2,.how h2,.area h2,.q h2{font-size:clamp(34px,5vw,56px);font-weight:800;color:var(--slate)}
+.sv .lead{max-width:40em;color:#4a565d;margin:14px 0 40px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.card{background:#fff;border:1px solid #e3ded3;border-radius:4px;overflow:hidden}
+.card img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;background:var(--sky)}
+.card div{padding:18px 20px 22px}
+.card h3{font-size:26px;font-weight:800;color:var(--slate);margin-bottom:6px}
+.card p{margin:0;color:#4a565d}
+.list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 22px;margin-top:26px;padding:0;list-style:none}
+.list li{padding:12px 0;border-top:2px solid var(--copper);font-weight:600;color:var(--slate)}
+/* how it works: a real sequence */
+.how{background:var(--slate);color:#e7ecee;padding:80px 0;margin-top:60px}
+.how h2{color:#fff}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:36px;counter-reset:s}
+.steps div{counter-increment:s;padding-top:18px;border-top:1px solid #56656e}
+.steps div::before{content:"Step " counter(s);display:block;color:var(--copper);font-weight:600;margin-bottom:6px}
+.steps h3{font-size:28px;color:#fff;margin-bottom:8px}
+/* area + gallery */
+.area{padding:80px 0}
+.area .two{display:grid;grid-template-columns:1fr 1.2fr;gap:44px;align-items:start}
+.towns{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.towns span{background:#fff;border:1px solid #ddd6c9;padding:7px 13px;border-radius:30px;font-weight:600;color:var(--slate2)}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.gal img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:3px;background:var(--sky)}
+.rev{margin-top:26px;padding:22px;background:#fff;border-left:5px solid var(--copper)}
+.rev b{font-family:Archivo;font-stretch:78%;font-size:40px;color:var(--slate)}
+/* quote */
+.q{background:var(--sky);padding:80px 0}
+.q .two{display:grid;grid-template-columns:1fr 1.1fr;gap:44px}
+form{display:grid;grid-template-columns:1fr 1fr;gap:14px;background:#fff;padding:26px;border-radius:4px}
+label{display:grid;gap:6px;font-weight:600;font-size:15px}
+input,select,textarea{font:16px "Source Sans 3",sans-serif;padding:12px;border:1px solid #c9cfd2;border-radius:4px;background:#fff;color:var(--ink)}
+.full{grid-column:1/-1}
+button{font:600 17px "Source Sans 3";background:var(--slate);color:#fff;border:0;border-radius:6px;padding:15px;cursor:pointer}
+#ok{color:var(--brick);font-weight:600;margin:0}
+footer{background:var(--ink);color:#aeb8bd;padding:34px 0;font-size:15px}
+footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px}
+.mcall{display:none}
+:focus-visible{outline:3px solid var(--copper);outline-offset:2px}
+@media(max-width:820px){
+ .grid,.steps,.list{grid-template-columns:1fr}
+ .area .two,.q .two{grid-template-columns:1fr}
+ form{grid-template-columns:1fr}
+ .top .call{display:none}
+ .mcall{display:block;position:fixed;left:12px;right:12px;bottom:12px;z-index:9;text-align:center;background:var(--copper);color:#fff;font-weight:700;padding:16px;border-radius:8px;text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+ body{padding-bottom:80px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="note">Free redesign preview made for Straight Plumbing &amp; Heating by Bader. Not live, not indexed.</div>
+
+<header class="top"><div class="w">
+  <a class="logo" href="#">STRAIGHT<span> PLUMBING &amp; HEATING</span></a>
+  <a class="call" href="tel:+17816607284">Call 781-660-7284</a>
+</div></header>
+
+<section class="hero"><div class="w">
+  <h1>Quoted straight. Done right.</h1>
+  <p>Toilets, faucets, water heaters, boilers, drains and gas lines across Weymouth, Quincy, Braintree and nearby towns. Licensed and insured in Massachusetts, 10+ years of experience.</p>
+  <div class="btns">
+    <a class="btn cu" href="#quote">Get a straight quote</a>
+    <a class="btn ol" href="tel:+17816607284">781-660-7284</a>
+  </div>
+  <div class="proof"><div><b>5.0 ★</b>Google rating</div><div><b>10+</b>years experience</div><div><b>Licensed</b>and insured in MA</div></div>
+</div></section>
+
+<section class="sv"><div class="w">
+  <h2>What we do</h2>
+  <p class="lead">The everyday jobs and the big ones, quoted up front.</p>
+  <div class="grid"><div class="card"><img src="https://images.squarespace-cdn.com/content/v1/6a9213a438094a3a4a2248a3/310ce8b4-dd4c-4561-915d-8600cd2c26ff/boiler.jpg" alt="Boilers &amp; heating by Straight Plumbing &amp; Heating" loading="lazy"><div><h3>Boilers &amp; heating</h3><p>Boiler repair and replacement to keep the heat on all winter.</p></div></div></div>
+  <ul class="list"><li>Toilets</li><li>Faucets</li><li>Water heaters</li><li>Showers &amp; tubs</li><li>Drain clogs</li><li>Garbage disposals</li><li>Gas lines</li><li>Boilers</li></ul>
+</div></section>
+
+<section class="how"><div class="w">
+  <h2>How it works</h2>
+  <div class="steps"><div><h3>Call or send the form</h3><p>Tell us what&#x27;s going on and where you are.</p></div><div><h3>Straight quote</h3><p>You get a clear price before any work starts.</p></div><div><h3>Done right</h3><p>Licensed, insured work, and we clean up after.</p></div></div>
+</div></section>
+
+<section class="area"><div class="w two">
+  <div>
+    <h2>Where we work</h2>
+    <p>Serving the South Shore.</p>
+    <div class="towns"><span>Weymouth</span><span>Quincy</span><span>Braintree</span><span>Hingham</span><span>Milton</span><span>Randolph</span><span>Canton</span><span>Dedham</span></div>
+    <div class="rev"><b>5.0 ★</b> on Google.<br><a href="https://www.google.com/search?q=Straight+Plumbing+%26+Heating+reviews">Read the reviews</a></div>
+  </div>
+  
+</div></section>
+
+<section class="q" id="quote"><div class="w two">
+  <div>
+    <h2>Get a straight quote</h2>
+    <p>Send the details and we'll get back to you with a quote. Prefer to talk? Call <a href="tel:+17816607284">781-660-7284</a>.</p>
+  </div>
+  <form id="f">
+    <label>Name<input id="n" required autocomplete="name"></label>
+    <label>Phone<input id="p" type="tel" required autocomplete="tel"></label>
+    <label>Town<input id="t"></label>
+    <label>What do you need?<select id="s"><option>Toilet</option><option>Faucet</option><option>Water heater</option><option>Shower or tub</option><option>Boiler or heating</option><option>Drain clog</option><option>Gas line</option><option>Other</option></select></label>
+    <label class="full">Details<textarea id="m" rows="4" placeholder="What&#x27;s going on?"></textarea></label>
+    <button class="full" type="submit">Send my request</button>
+    <p id="ok" class="full" hidden>Preview only: once live, this goes straight to Straight Plumbing &amp; Heating's phone.</p>
+  </form>
+</div></section>
+
+<footer><div class="w"><span>Straight Plumbing &amp; Heating · Licensed and insured in MA</span><a href="tel:+17816607284">781-660-7284</a></div></footer>
+<a class="mcall" href="tel:+17816607284">Call for a free estimate</a>
+<script>document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();document.getElementById('ok').hidden=false;});</script>
+</body>
+</html>
