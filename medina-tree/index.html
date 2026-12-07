@@ -1,0 +1,57 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Medina Tree Redesign</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+
+</head><body><div class="note">Free redesign preview made for Medina Tree Services. Not their official site.</div>
+
+<section class="band"><div class="wrap hero">
+  <div>
+    <h1>Medina Tree Services</h1>
+    <p class="lead">Tree removal, stump grinding and 24/7 emergency service for Waltham and MetroWest.</p>
+    <div class="btns"><a class="btn hot" href="tel:+15088790900">Call now</a><a class="btn ghost" href="#quote">Get a free quote</a></div>
+    <div class="phone">(508) 879-0900</div>
+    <div class="stars"><b>★</b> 4.9 on Google · 40 reviews</div>
+  </div>
+  <div class="fig"><svg viewBox="0 0 400 400" aria-label="Badge">
+    <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#1f7a3d"/><stop offset="1" stop-color="#e07a1a"/></linearGradient></defs>
+    <circle cx="200" cy="200" r="180" fill="var(--pale)"/>
+    <circle cx="200" cy="200" r="150" fill="none" stroke="url(#g)" stroke-width="26" stroke-linecap="round" stroke-dasharray="700 943" transform="rotate(135 200 200)"/>
+    <circle cx="200" cy="200" r="112" fill="var(--bg)" stroke="var(--line)" stroke-width="2"/>
+    <text x="200" y="215" text-anchor="middle" font-family="Space Grotesk" font-size="54" font-weight="700" fill="var(--ink)">4.9</text>
+    <text x="200" y="252" text-anchor="middle" font-family="Inter" font-size="16" fill="var(--mute)">40 Google reviews</text>
+    <circle cx="310" cy="300" r="13" fill="#e07a1a"/>
+  </svg></div>
+</div></section>
+
+<section class="band pale"><div class="wrap">
+  <h2>What we do</h2>
+  <div class="grid">
+<div class="card"><h3>Tree removal</h3><p>Safe removal of any size tree.</p></div><div class="card"><h3>Emergency service</h3><p>Storm damage handled any hour.</p></div><div class="card"><h3>Stump grinding</h3><p>Stumps gone, ground level again.</p></div><div class="card"><h3>Firewood</h3><p>Seasoned firewood for winter.</p></div><div class="card"><h3>Landscaping</h3><p>Yard work after the trees are done.</p></div><div class="card"><h3>Snow removal</h3><p>Driveways and lots cleared.</p></div>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>Why customers pick us</h2>
+  <div class="why"><div><b>4.9 stars</b>Rated 4.9 on Google across 40 reviews.</div><div><b>15+ years</b>Over fifteen years of tree work.</div><div><b>24/7</b>Emergency line open around the clock.</div></div>
+</div></section>
+
+<section class="band pale" id="quote"><div class="wrap">
+  <h2>Get a free quote</h2>
+  <form id="f">
+    <label>Name<input id="n" required></label>
+    <label>Phone<input id="p" type="tel" required></label>
+    <label>Town<input id="t"></label>
+    <label>Service<select id="s"><option>Tree removal</option><option>Emergency service</option><option>Stump grinding</option><option>Firewood</option><option>Landscaping</option><option>Snow removal</option></select></label>
+    <label class="full">What's going on?<textarea id="m" rows="4"></textarea></label>
+    <button class="full" type="submit">Request my quote</button>
+    <p id="ok" class="full" hidden>Preview only: this form isn't connected yet. Once live, requests go straight to your phone.</p>
+  </form>
+</div></section>
+
+<footer class="band"><div class="wrap">Medina Tree Services · (508) 879-0900 · Waltham, MA</div></footer>
+
+<script>{const f=document.getElementById('f');f.addEventListener('submit',e=>{e.preventDefault();document.getElementById('ok').hidden=false;});}</script>
+</body></html>
