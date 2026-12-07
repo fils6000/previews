@@ -69,8 +69,9 @@ section.pad{padding:96px 0}
 /* work gallery */
 .work{background:var(--ink);color:#fff}
 .work .hd h2{color:#fff}.work .hd p{color:rgba(255,255,255,.7)}
-.mason{columns:3 260px;column-gap:14px}
-.mason img{width:100%;margin:0 0 14px;border-radius:10px;break-inside:avoid}
+.mason{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.mason img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:10px;background:#222}
+.mason img:first-child{grid-column:span 2;grid-row:span 2}
 /* reviews */
 .revs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .rv{background:#fff;border-radius:14px;padding:26px 24px;border:1px solid #e6e9ec;display:flex;flex-direction:column;gap:14px}
@@ -121,6 +122,8 @@ footer.ft .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px}
  .trust .t:nth-child(3){border-left:0}
  .trust .t{border-top:1px solid #edf0f2}
  .sv,.revs{grid-template-columns:1fr}
+ .mason{grid-template-columns:1fr 1fr}
+ .trust{margin-top:24px}
  .hd{display:block}.hd p{margin-top:12px}
  form{grid-template-columns:1fr}
  .top .call span{display:none}
