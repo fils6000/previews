@@ -1,0 +1,57 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>247 Cleaning Redesign</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+
+</head><body><div class="note">Free redesign preview made for 247 Cleaning Boston. Not their official site.</div>
+
+<section class="band"><div class="wrap hero">
+  <div>
+    <h1>247 Cleaning Boston</h1>
+    <p class="lead">Home and office cleaning across Boston: routine, deep, move-out and post-construction.</p>
+    <div class="btns"><a class="btn hot" href="tel:+17743275187">Call now</a><a class="btn ghost" href="#quote">Get a free quote</a></div>
+    <div class="phone">(774) 327-5187</div>
+    <div class="stars"><b>★</b> 5.0 on Google · 40 reviews</div>
+  </div>
+  <div class="fig"><svg viewBox="0 0 400 400" aria-label="Badge">
+    <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#1f7a3d"/><stop offset="1" stop-color="#e07a1a"/></linearGradient></defs>
+    <circle cx="200" cy="200" r="180" fill="var(--pale)"/>
+    <circle cx="200" cy="200" r="150" fill="none" stroke="url(#g)" stroke-width="26" stroke-linecap="round" stroke-dasharray="700 943" transform="rotate(135 200 200)"/>
+    <circle cx="200" cy="200" r="112" fill="var(--bg)" stroke="var(--line)" stroke-width="2"/>
+    <text x="200" y="215" text-anchor="middle" font-family="Space Grotesk" font-size="54" font-weight="700" fill="var(--ink)">5.0</text>
+    <text x="200" y="252" text-anchor="middle" font-family="Inter" font-size="16" fill="var(--mute)">40 Google reviews</text>
+    <circle cx="310" cy="300" r="13" fill="#e07a1a"/>
+  </svg></div>
+</div></section>
+
+<section class="band pale"><div class="wrap">
+  <h2>What we do</h2>
+  <div class="grid">
+<div class="card"><h3>Routine cleaning</h3><p>Weekly or bi-weekly visits that keep things fresh.</p></div><div class="card"><h3>Deep cleaning</h3><p>Every corner, baseboard and appliance.</p></div><div class="card"><h3>Move in / move out</h3><p>Get the deposit back or start clean.</p></div><div class="card"><h3>Post-construction</h3><p>Dust and debris gone after the work.</p></div><div class="card"><h3>Commercial cleaning</h3><p>Offices and shops cleaned on your schedule.</p></div><div class="card"><h3>Free quote</h3><p>A clear price in minutes.</p></div>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>Why customers pick us</h2>
+  <div class="why"><div><b>5.0 stars</b>Five stars on Google across 40 reviews.</div><div><b>Flexible times</b>Booked around your schedule.</div><div><b>Local</b>Serving Boston and nearby towns.</div></div>
+</div></section>
+
+<section class="band pale" id="quote"><div class="wrap">
+  <h2>Get a free quote</h2>
+  <form id="f">
+    <label>Name<input id="n" required></label>
+    <label>Phone<input id="p" type="tel" required></label>
+    <label>Town<input id="t"></label>
+    <label>Service<select id="s"><option>Routine cleaning</option><option>Deep cleaning</option><option>Move in / move out</option><option>Post-construction</option><option>Commercial cleaning</option><option>Free quote</option></select></label>
+    <label class="full">What's going on?<textarea id="m" rows="4"></textarea></label>
+    <button class="full" type="submit">Request my quote</button>
+    <p id="ok" class="full" hidden>Preview only: this form isn't connected yet. Once live, requests go straight to your phone.</p>
+  </form>
+</div></section>
+
+<footer class="band"><div class="wrap">247 Cleaning Boston · (774) 327-5187 · Boston, MA</div></footer>
+
+<script>{const f=document.getElementById('f');f.addEventListener('submit',e=>{e.preventDefault();document.getElementById('ok').hidden=false;});}</script>
+</body></html>
