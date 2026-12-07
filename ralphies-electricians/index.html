@@ -4,149 +4,206 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>Ralphie&#x27;s Electricians · Newton</title>
+<title>Ralphie&#x27;s Electricians · Newton &amp; Greater Boston</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,500..900&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{--slate:#22252b;--slate2:#353a42;--copper:#e0a81e;--clap:#f6f5f0;--brick:#a0522d;--sky:#ecebe4;--ink:#16181c}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--clap);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif}
+body{margin:0;background:var(--clap);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
 a{color:inherit}
-h1,h2,h3{font-family:Archivo,sans-serif;font-stretch:78%;line-height:1;margin:0;letter-spacing:-.01em}
-.w{max-width:1180px;margin:0 auto;padding:0 max(5vw,18px)}
-.note{background:var(--ink);color:#cfd6da;font-size:13px;text-align:center;padding:7px 16px}
-/* top bar */
-.top{position:sticky;top:0;z-index:5;background:rgba(245,243,238,.96);backdrop-filter:blur(6px);border-bottom:1px solid #ddd8cd}
-.top .w{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
-.logo{font-family:Archivo;font-stretch:75%;font-weight:900;font-size:26px;text-decoration:none;color:var(--slate)}
+h1,h2,h3{font-family:Archivo,sans-serif;font-stretch:82%;line-height:1;margin:0;letter-spacing:-.015em}
+.w{max-width:1200px;margin:0 auto;padding:0 max(5vw,18px)}
+.note{background:#000;color:#bbb;font-size:12.5px;text-align:center;padding:6px 16px}
+.top{position:sticky;top:0;z-index:20;background:var(--slate);color:#fff;box-shadow:0 1px 0 rgba(255,255,255,.08)}
+.top .w{display:flex;align-items:center;justify-content:space-between;gap:18px;height:70px}
+.logo{font-family:Archivo;font-stretch:70%;font-weight:900;font-size:28px;letter-spacing:.01em;text-decoration:none;line-height:1}
 .logo span{color:var(--copper)}
-.call{background:var(--copper);color:#fff;text-decoration:none;font-weight:600;padding:11px 18px;border-radius:6px;white-space:nowrap}
-.call:hover{background:#9f6130}
-/* hero: roof photo with ridge-line cut */
-.hero{position:relative;color:#fff;background:var(--slate) url("") center/cover;clip-path:polygon(0 0,100% 0,100% 88%,50% 100%,0 88%)}
-.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(26,34,40,.92) 30%,rgba(26,34,40,.45))}
-.hero .w{position:relative;padding-top:clamp(64px,11vw,130px);padding-bottom:clamp(110px,14vw,170px)}
-.hero h1{font-size:clamp(46px,8vw,104px);font-weight:900;max-width:11ch}
-.hero p{font-size:20px;max-width:34em;margin:22px 0 30px;color:#e4e9eb}
-.hero .btns{display:flex;flex-wrap:wrap;gap:12px}
-.btn{display:inline-block;padding:15px 24px;border-radius:6px;font-weight:600;text-decoration:none}
-.btn.cu{background:var(--copper);color:#fff}
-.btn.ol{border:2px solid #fff;color:#fff}
-.proof{display:flex;flex-wrap:wrap;gap:28px;margin-top:38px;font-size:15px;color:#cfd8dc}
-.proof b{display:block;font-family:Archivo;font-stretch:78%;font-size:34px;color:#fff;line-height:1}
-/* services with their photos */
-.sv{padding:90px 0 40px}
-.sv h2,.how h2,.area h2,.q h2{font-size:clamp(34px,5vw,56px);font-weight:800;color:var(--slate)}
-.sv .lead{max-width:40em;color:#4a565d;margin:14px 0 40px}
-.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
-.card{background:#fff;border:1px solid #e3ded3;border-radius:4px;overflow:hidden}
-.card img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;background:var(--sky)}
-.card div{padding:18px 20px 22px}
-.card h3{font-size:26px;font-weight:800;color:var(--slate);margin-bottom:6px}
-.card p{margin:0;color:#4a565d}
-.list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 22px;margin-top:26px;padding:0;list-style:none}
-.list li{padding:12px 0;border-top:2px solid var(--copper);font-weight:600;color:var(--slate)}
-/* how it works: a real sequence */
-.how{background:var(--slate);color:#e7ecee;padding:80px 0;margin-top:60px}
-.how h2{color:#fff}
-.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:36px;counter-reset:s}
-.steps div{counter-increment:s;padding-top:18px;border-top:1px solid #56656e}
-.steps div::before{content:"Step " counter(s);display:block;color:var(--copper);font-weight:600;margin-bottom:6px}
-.steps h3{font-size:28px;color:#fff;margin-bottom:8px}
-/* area + gallery */
-.area{padding:80px 0}
-.area .two{display:grid;grid-template-columns:1fr 1.2fr;gap:44px;align-items:start}
-.towns{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
-.towns span{background:#fff;border:1px solid #ddd6c9;padding:7px 13px;border-radius:30px;font-weight:600;color:var(--slate2)}
-.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
-.gal img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:3px;background:var(--sky)}
-.rev{margin-top:26px;padding:22px;background:#fff;border-left:5px solid var(--copper)}
-.rev b{font-family:Archivo;font-stretch:78%;font-size:40px;color:var(--slate)}
+.nav{display:flex;gap:26px;font-weight:500;font-size:15px}
+.nav a{text-decoration:none;opacity:.85}.nav a:hover{opacity:1}
+.call{background:var(--copper);color:#fff;text-decoration:none;font-weight:600;padding:12px 18px;border-radius:8px;white-space:nowrap;display:flex;gap:8px;align-items:center}
+.call svg{width:18px;height:18px}
+/* hero */
+.hero{background:var(--slate);color:#fff;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:90px;background:var(--clap)}
+.hero .w{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;padding-top:clamp(44px,7vw,90px);position:relative;z-index:1}
+.badge{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);padding:8px 14px 8px 10px;border-radius:40px;font-size:14px;font-weight:500}
+.badge .g{width:22px;height:22px;border-radius:50%;background:#fff;display:grid;place-items:center}
+.stars{color:#fbbc04;letter-spacing:1px}
+.hero h1{font-size:clamp(44px,6.4vw,86px);font-weight:850;margin:22px 0 20px}
+.hero h1 em{font-style:normal;color:var(--copper)}
+.hero p.lead{font-size:19px;color:rgba(255,255,255,.82);max-width:32em;margin:0 0 30px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:16px 24px;border-radius:9px;font-weight:600;text-decoration:none;font-size:16px}
+.btn.cu{background:var(--copper);color:#fff;box-shadow:0 10px 24px -10px var(--copper)}
+.btn.ol{border:1.5px solid rgba(255,255,255,.4);color:#fff}
+.facts{display:flex;flex-wrap:wrap;gap:10px 26px;margin:34px 0 0;padding:0;list-style:none;font-size:14.5px;color:rgba(255,255,255,.78)}
+.facts li::before{content:"✓";color:var(--copper);font-weight:700;margin-right:7px}
+.shot{position:relative;padding-bottom:30px}
+.shot img{width:100%;aspect-ratio:4/4.4;object-fit:cover;border-radius:16px;box-shadow:0 30px 60px -20px rgba(0,0,0,.6)}
+.shot .q{position:absolute;left:-34px;bottom:0;max-width:330px;background:#fff;color:var(--ink);border-radius:12px;padding:16px 18px;box-shadow:0 20px 40px -12px rgba(0,0,0,.35);font-size:14.5px;line-height:1.45}
+.shot .q b{display:block;margin-top:8px;font-size:13px;color:#5b6670;font-weight:600}
+.shot .q .stars{font-size:14px}
+/* trust bar */
+.trust{position:relative;z-index:2}
+.trust .w>div{background:#fff;border-radius:14px;box-shadow:0 14px 40px -18px rgba(0,0,0,.25);display:grid;grid-template-columns:repeat(4,1fr);margin-top:-10px}
+.trust .t{padding:22px 24px;border-left:1px solid #edf0f2}
+.trust .t:first-child{border-left:0}
+.trust b{display:block;font-family:Archivo;font-stretch:80%;font-size:32px;color:var(--slate);line-height:1.05}
+.trust span{font-size:14px;color:#5b6670}
+/* sections */
+section.pad{padding:96px 0}
+.hd{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:38px}
+.hd h2{font-size:clamp(36px,4.6vw,58px);font-weight:800;color:var(--slate);max-width:14em}
+.hd p{max-width:30em;color:#56626b;margin:0}
+.sv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.sv article{background:#fff;border-radius:14px;overflow:hidden;border:1px solid #e6e9ec;display:flex;flex-direction:column}
+.sv img{aspect-ratio:4/3;object-fit:cover;width:100%;background:var(--sky)}
+.sv div{padding:20px 22px 24px}
+.sv h3{font-size:25px;font-weight:800;color:var(--slate);margin-bottom:8px}
+.sv p{margin:0;color:#56626b;font-size:15.5px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.chips span{background:#fff;border:1px solid #e1e5e8;border-radius:40px;padding:9px 16px;font-weight:500;font-size:15px}
+/* work gallery */
+.work{background:var(--ink);color:#fff}
+.work .hd h2{color:#fff}.work .hd p{color:rgba(255,255,255,.7)}
+.mason{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.mason img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:10px;background:#222}
+.mason img:first-child{grid-column:span 2;grid-row:span 2}
+/* reviews */
+.revs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.rv{background:#fff;border-radius:14px;padding:26px 24px;border:1px solid #e6e9ec;display:flex;flex-direction:column;gap:14px}
+.rv p{margin:0;font-size:16px;line-height:1.55}
+.rv footer{display:flex;align-items:center;gap:12px;margin-top:auto;font-weight:600;font-size:15px}
+.rv .av{width:38px;height:38px;border-radius:50%;background:var(--slate);color:#fff;display:grid;place-items:center;font-family:Archivo;font-weight:800}
+.rv small{display:block;font-weight:400;color:#6b767e;font-size:13px}
+.allrev{margin-top:26px;font-weight:600}
+/* about */
+.about .w{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center}
+.about img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:16px}
+.about h2{font-size:clamp(34px,4.4vw,54px);font-weight:800;color:var(--slate);margin-bottom:20px}
+.about p{color:#45515a;font-size:17.5px}
+.steps{display:grid;gap:18px;margin-top:28px;counter-reset:s}
+.steps div{display:grid;grid-template-columns:44px 1fr;gap:16px;align-items:start;counter-increment:s}
+.steps div::before{content:counter(s);width:44px;height:44px;border-radius:50%;background:var(--copper);color:#fff;display:grid;place-items:center;font-family:Archivo;font-weight:800;font-size:20px}
+.steps h3{font-size:22px;color:var(--slate);margin:4px 0 4px}
+.steps p{margin:0;color:#56626b;font-size:15.5px}
+/* area */
+.area{background:var(--sky)}
+.area .w{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.area h2{font-size:clamp(34px,4.4vw,54px);font-weight:800;color:var(--slate);margin-bottom:16px}
+.towns{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}
+.towns span{background:#fff;padding:9px 15px;border-radius:40px;font-weight:600;color:var(--slate2);font-size:15px}
+.pin{aspect-ratio:1.3;border-radius:16px;background:var(--slate);position:relative;overflow:hidden;display:grid;place-items:center}
+.pin svg{width:100%;height:100%}
 /* quote */
-.q{background:var(--sky);padding:80px 0}
-.q .two{display:grid;grid-template-columns:1fr 1.1fr;gap:44px}
-form{display:grid;grid-template-columns:1fr 1fr;gap:14px;background:#fff;padding:26px;border-radius:4px}
-label{display:grid;gap:6px;font-weight:600;font-size:15px}
-input,select,textarea{font:16px "Source Sans 3",sans-serif;padding:12px;border:1px solid #c9cfd2;border-radius:4px;background:#fff;color:var(--ink)}
+.q2{background:var(--slate);color:#fff}
+.q2 .w{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:center}
+.q2 h2{font-size:clamp(38px,5vw,64px);font-weight:850;margin-bottom:18px}
+.q2 p{color:rgba(255,255,255,.8);font-size:18px}
+.q2 .big{font-family:Archivo;font-stretch:80%;font-size:40px;font-weight:800;text-decoration:none;color:#fff;display:inline-block;margin-top:10px}
+form{display:grid;grid-template-columns:1fr 1fr;gap:14px;background:#fff;color:var(--ink);padding:30px;border-radius:16px}
+label{display:grid;gap:6px;font-weight:600;font-size:14px}
+input,select,textarea{font:16px Inter,sans-serif;padding:13px;border:1px solid #cfd5da;border-radius:8px;background:#fff;color:var(--ink)}
 .full{grid-column:1/-1}
-button{font:600 17px "Source Sans 3";background:var(--slate);color:#fff;border:0;border-radius:6px;padding:15px;cursor:pointer}
+button{font:600 17px Inter,sans-serif;background:var(--copper);color:#fff;border:0;border-radius:9px;padding:16px;cursor:pointer}
 #ok{color:var(--brick);font-weight:600;margin:0}
-footer{background:var(--ink);color:#aeb8bd;padding:34px 0;font-size:15px}
-footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px}
+footer.ft{background:#000;color:#9aa4ab;padding:36px 0;font-size:14.5px}
+footer.ft .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px}
 .mcall{display:none}
 :focus-visible{outline:3px solid var(--copper);outline-offset:2px}
-@media(max-width:820px){
- .grid,.steps,.list{grid-template-columns:1fr}
- .area .two,.q .two{grid-template-columns:1fr}
+@media(max-width:900px){
+ .nav{display:none}
+ .hero .w,.about .w,.area .w,.q2 .w{grid-template-columns:1fr}
+ .shot .q{left:12px;right:12px;max-width:none}
+ .trust .w>div{grid-template-columns:1fr 1fr}
+ .trust .t:nth-child(3){border-left:0}
+ .trust .t{border-top:1px solid #edf0f2}
+ .sv,.revs{grid-template-columns:1fr}
+ .mason{grid-template-columns:1fr 1fr}
+ .trust{margin-top:24px}
+ .hd{display:block}.hd p{margin-top:12px}
  form{grid-template-columns:1fr}
- .top .call{display:none}
- .mcall{display:block;position:fixed;left:12px;right:12px;bottom:12px;z-index:9;text-align:center;background:var(--copper);color:#fff;font-weight:700;padding:16px;border-radius:8px;text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,.25)}
- body{padding-bottom:80px}
+ .top .call span{display:none}
+ .mcall{display:block;position:fixed;left:12px;right:12px;bottom:12px;z-index:30;text-align:center;background:var(--copper);color:#fff;font-weight:700;padding:16px;border-radius:10px;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+ body{padding-bottom:84px}
+ section.pad{padding:70px 0}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-.hgrid{display:grid;grid-template-columns:1.25fr .9fr;gap:40px;align-items:center}.hart svg{width:100%;height:auto;display:block}@media(max-width:820px){.hgrid{grid-template-columns:1fr}.hart{max-width:300px}}
-.rev.big{margin-top:0;padding:40px;font-size:20px;align-self:center}.rev.big b{display:block;font-size:84px;line-height:1;margin-bottom:8px}
 </style>
 </head>
 <body>
 <div class="note">Free redesign preview made for Ralphie&#x27;s Electricians by Bader. Not live, not indexed.</div>
-
 <header class="top"><div class="w">
-  <a class="logo" href="#">RALPHIE&#x27;S<span> ELECTRICIANS</span></a>
-  <a class="call" href="tel:+16173265350">Call (617) 326-5350</a>
+  <a class="logo" href="#">RALPHIE&#x27;S<span> ELECTRIC</span></a>
+  <nav class="nav"><a href="#services">Services</a><a href="#work">Our work</a><a href="#reviews">Reviews</a><a href="#area">Service area</a></nav>
+  <a class="call" href="tel:+16173265350"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg><span>(617) 326-5350</span></a>
 </div></header>
 
-<section class="hero"><div class="w hgrid"><div>
-  <h1>Electricians Greater Boston trusts.</h1>
-  <p>Residential, commercial and industrial electrical work, plus EV charger installs. Over 30 years of experience, with offices in Newton and Walpole.</p>
-  <div class="btns">
-    <a class="btn cu" href="#quote">Get a quote</a>
-    <a class="btn ol" href="tel:+16173265350">(617) 326-5350</a>
-  </div>
-  <div class="proof"><div><b>5.0 ★</b>Google rating</div><div><b>112</b>Google reviews</div><div><b>30+</b>years experience</div></div>
-</div><div class="hart"><svg viewBox="0 0 400 400" aria-hidden="true"><circle cx="200" cy="200" r="190" fill="rgba(255,255,255,.06)"/><rect x="95" y="60" width="210" height="280" rx="14" fill="#e9ecef"/><rect x="115" y="82" width="170" height="236" rx="6" fill="var(--slate2)"/><rect x="135" y="100" width="58" height="22" rx="4" fill="#cfd5da"/><rect x="207" y="100" width="58" height="22" rx="4" fill="#cfd5da"/><rect x="135" y="133" width="58" height="22" rx="4" fill="#cfd5da"/><rect x="207" y="133" width="58" height="22" rx="4" fill="#cfd5da"/><rect x="135" y="166" width="58" height="22" rx="4" fill="#cfd5da"/><rect x="207" y="166" width="58" height="22" rx="4" fill="var(--copper)"/><rect x="135" y="199" width="58" height="22" rx="4" fill="#cfd5da"/><rect x="207" y="199" width="58" height="22" rx="4" fill="#cfd5da"/><rect x="135" y="232" width="58" height="22" rx="4" fill="#cfd5da"/><rect x="207" y="232" width="58" height="22" rx="4" fill="#cfd5da"/><rect x="135" y="265" width="58" height="22" rx="4" fill="#cfd5da"/><rect x="207" y="265" width="58" height="22" rx="4" fill="#cfd5da"/><rect x="135" y="298" width="58" height="22" rx="4" fill="#cfd5da"/><rect x="207" y="298" width="58" height="22" rx="4" fill="#cfd5da"/><path d="M236 28 170 190h46l-30 150 86-190h-50z" fill="var(--copper)" stroke="var(--slate)" stroke-width="6" stroke-linejoin="round"/></svg></div></div></section>
-
-<section class="sv"><div class="w">
-  <h2>What we do</h2>
-  <p class="lead">From a new outlet to a full commercial fit-out.</p>
-  <div class="grid"></div>
-  <ul class="list"><li>Residential electrical</li><li>Commercial electrical</li><li>Industrial electrical</li><li>EV chargers</li><li>Repairs &amp; maintenance</li><li>Panel upgrades</li></ul>
-</div></section>
-
-<section class="how"><div class="w">
-  <h2>How it works</h2>
-  <div class="steps"><div><h3>Call or send the form</h3><p>Tell us what you need wired, fixed or installed.</p></div><div><h3>Clear quote</h3><p>We explain the work and the price up front.</p></div><div><h3>Done to code</h3><p>Licensed electricians, safe work, clean finish.</p></div></div>
-</div></section>
-
-<section class="area"><div class="w two">
+<section class="hero"><div class="w">
   <div>
-    <h2>Where we work</h2>
-    <p>Offices in Newton and Walpole, serving Greater Boston.</p>
-    <div class="towns"><span>Newton</span><span>Walpole</span><span>Greater Boston</span></div>
+    <span class="badge"><span class="g"><svg width="14" height="14" viewBox="0 0 48 48"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3A12 12 0 1 1 24 12c3 0 5.8 1.1 7.9 3l5.7-5.7A20 20 0 1 0 44 24c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8A12 12 0 0 1 24 12c3 0 5.8 1.1 7.9 3l5.7-5.7A20 20 0 0 0 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2A12 12 0 0 1 12.7 28l-6.5 5A20 20 0 0 0 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3a12 12 0 0 1-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg></span><span class="stars">★★★★★</span> 5.0 from 112 Google reviews</span>
+    <h1>Clean, careful <em>electrical work.</em></h1>
+    <p class="lead">Panels and service upgrades, EV chargers, dedicated circuits, lighting and new construction wiring. Over 30 years of experience, with offices in Newton and Walpole.</p>
+    <div class="btns"><a class="btn cu" href="#quote">Get a quote</a><a class="btn ol" href="tel:+16173265350">Call (617) 326-5350</a></div>
+    <ul class="facts"><li>30+ years experience</li><li>EV chargers &amp; panels</li><li>Residential &amp; commercial</li></ul>
   </div>
-  <div class="rev big"><b>5.0 ★</b> from 112 Google reviews.<br><a href="https://www.google.com/search?q=Ralphie%27s+Electricians+Newton+reviews">Read them on Google</a></div>
-  
+  <div class="shot">
+    <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R8lHc9-BQvjdCvMdMtxSD4Lpt56ltIeZvzTr8Q8X6utg1jo3sB8pyYErZHReiLQL9yDi9RI2izrY1Djqqosa4zgSKNbxw9zli_JEs8PnNcVkAFtDVFRsHlUR7yEjeXPFUM8QBBSA=w1100-k-no" alt="Ralphie&#x27;s Electricians">
+    <div class="q"><span class="stars">★★★★★</span><br>“I called Ralphie&#x27;s Friday morning and they had someone at my house by 10am. He was super friendly, explained everything and fixed the problem.”<b>Kerri Mendonca, Google review</b></div>
+  </div>
 </div></section>
 
-<section class="q" id="quote"><div class="w two">
+<div class="trust"><div class="w"><div><div class="t"><b>5.0 ★</b><span>Google rating</span></div><div class="t"><b>112</b><span>Google reviews</span></div><div class="t"><b>30+ yrs</b><span>Experience</span></div><div class="t"><b>Newton</b><span>&amp; Walpole offices</span></div></div></div></div>
+
+<section class="pad" id="services"><div class="w">
+  <div class="hd"><h2>From one outlet to a whole new panel.</h2><p>Brad, Wayne and the crew show up on time, explain the fix, and leave the place clean.</p></div>
+  <div class="sv"><article><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Rp9GkBbMQlj7c2dQ9FRRvZlbOA-8zoR5sUNLKi3vqTwiUz6DZ41LZiQuchF7ilPc68s1eRF1sSZd41cTziFYh5IotvpPaa_fVJIYUVqmrx2tTmvEibIPLUEHLs9Mcqxjl_QfY=w800-k-no" alt="Panels &amp; service upgrades" loading="lazy"><div><h3>Panels &amp; service upgrades</h3><p>New panels, meters and service cables, done to code.</p></div></article><article><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QQ-ZVgBT3Ac7ARTpyczwPX_gt-CS03La3SD3VwZ-sZHsUfLS3HiGWBSuKYUvQz7bOPrzgXZHR9wpt_idDFkxUrDJN3UHlQmdNWB_el2faeR-39v_qs2RG9Q__vz5H5AEDhfqw=w800-k-no" alt="EV chargers &amp; 240V circuits" loading="lazy"><div><h3>EV chargers &amp; 240V circuits</h3><p>Level 2 EV chargers, dryer and induction stove outlets.</p></div></article><article><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SbAaF4ZooXJqPKn1xD7QZFEpGmwyDT6-3VdZVwm8MI_vviand2dMXkh9QfCNujmVKgh_aU30t1TIrXc4XuaxtxS_Y2giMpRXed4S9N-B2Ma8ECbOhRWaSG8JnN1wnLu7Bwnyyk=w800-k-no" alt="Lighting &amp; remodels" loading="lazy"><div><h3>Lighting &amp; remodels</h3><p>Recessed lighting, fixtures and kitchen and bath wiring.</p></div></article></div>
+  <div class="chips"><span>Panel upgrades</span><span>EV chargers</span><span>Dedicated circuits</span><span>Recessed lighting</span><span>Outlets &amp; switches</span><span>New construction</span><span>Commercial electrical</span><span>Troubleshooting</span></div>
+</div></section>
+
+<section class="pad work" id="work"><div class="w">
+  <div class="hd"><h2>Real jobs, real photos.</h2><p>Recent work from Ralphie&#x27;s Electricians.</p></div>
+  <div class="mason"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SidvumuH0XkVnYZEq5EqrirJjFml6x4-N6VElBHfF9Ip7XoLn0rjwW3DXTnhSwqfap2XIatMJeEm5Zh9CyMYo8jmyAHeqasNpCxT-xd-17Z1_eTG3UFF7L6QlYEc8hR54K0KcO=w800-k-no" alt="Job by Ralphie&#x27;s Electricians" loading="lazy"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SAkcA4fBFsldNO48zSeahQhbudErqP4DQtgaf0vwPpWmZqXcp7MECC_NOS0Yp8VAnfBtakAR4UztKeghOkN9ZELLinRnozrJGuHCciCYQqJ_xJn6jVRqTlCIdepXHrfabN1CcNJQ=w800-k-no" alt="Job by Ralphie&#x27;s Electricians" loading="lazy"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Tpa1dOCYkf9gpe4o3syuEh6REjXjxJNXXiySiPLtKGHphnAaG38CJoXocni9Z1lVEZ_sSN6jGC2ZoYte4lx0y6bH6AQnY3_pXvbNPyRWuEITbXNfgh2qY9Fb0NW7BG1iVZEWU1=w800-k-no" alt="Job by Ralphie&#x27;s Electricians" loading="lazy"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TuvIqLJYtFncI4cYfJ4xJ3jT2_swZnhGMFt_XjEBSRcS7496Bb_ih5RSgkUVYTfIme4A7ag7tax74Vx9bm5yrUrdtl8CjgxrlT5gNQ_E_ltVSiPuZPfo5STdwxWX0TcVU4BgjT=w800-k-no" alt="Job by Ralphie&#x27;s Electricians" loading="lazy"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Tzj4yCVSgBT560dsaZG4NPwYU-VUX4LJl4ZABC2L1pFCveefeh6vXjAPfsK02EJdRdN635RXSZwEne9aEZMgr_bx68ZaywCWhBOp-64zKujKPkY-pDEu5PEButnPxAynV67jc5xw=w800-k-no" alt="Job by Ralphie&#x27;s Electricians" loading="lazy"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Ta-Solc7jcrY5-TQO3TAqDsEheaOCXu4f2cRxyF1lkdj0Gr69GBaTT4z9aEZpvmgYNZnyleYgGofhsv60Qu9NzMohAY6psx7yH4qvlA2HPvwTrNngmp2a3zm9HdTTYr3j7muF5CQ=w800-k-no" alt="Job by Ralphie&#x27;s Electricians" loading="lazy"></div>
+</div></section>
+
+<section class="pad" id="reviews"><div class="w">
+  <div class="hd"><h2>112 neighbors gave us 5.0 stars.</h2><p>A few of the reviews, word for word from Google.</p></div>
+  <div class="revs"><div class="rv"><span class="stars">★★★★★</span><p>“Ralphie&#x27;s recently did an excellent job replacing the electric meter, panel, and SEU cable on my house. In addition to offering the best price (after getting 4 estimates), they were very nice and courteous and patient in responding to any questions I had.”</p><footer><span class="av">J</span><span>Jon Q<small>Google review</small></span></footer></div><div class="rv"><span class="stars">★★★★★</span><p>“I contacted Ralphie&#x27;s Electricians with a project to add two 240V outlets for an induction stove and new electric dryer. And to also add a level 2 EV charger. Wayne and Brad + crew were a pleasure to deal with.”</p><footer><span class="av">C</span><span>Chris Feller<small>Google review</small></span></footer></div><div class="rv"><span class="stars">★★★★★</span><p>“Brad did a beautiful job installing a new dedicated line outlet in our bathroom. Brad meticulously cut through a portion of a single tile so it looks perfect!”</p><footer><span class="av">P</span><span>Peter Flanagan<small>Google review</small></span></footer></div><div class="rv"><span class="stars">★★★★★</span><p>“I used Ralphie’s Electrician for the installation of my EV home charger, and I had a great experience. Everything went smoothly from start to finish.”</p><footer><span class="av">G</span><span>Gianluca De Rienzo<small>Google review</small></span></footer></div><div class="rv"><span class="stars">★★★★★</span><p>“Got a quote to have each outlet on it own breaker and it was a very fair price. Work was done after about 5 hours and looks great as well as runs perfectly how I had hoped.”</p><footer><span class="av">M</span><span>MARC BUNSZELL<small>Google review</small></span></footer></div><div class="rv"><span class="stars">★★★★★</span><p>“5 stars for responsiveness and professionalism. I lost power overnight on a Friday, on Saturday morning I found my main breaker was sparking causing lights to flicker and would not hold power. Ralphie’s sent an electrician within 2 hours.”</p><footer><span class="av">M</span><span>Michelle Sparks<small>Google review</small></span></footer></div></div>
+  <p class="allrev"><a href="https://www.google.com/search?q=Ralphie&#x27;s+Electricians+Newton+reviews">Read all 112 reviews on Google</a></p>
+</div></section>
+
+<section class="pad about"><div class="w">
+  <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Qub8Uv79FdCKvyvmBlYEXWDh7L2h7loGvFnWVnJViUDZccbJjh291PN62ewo4U6n1lwQpHFrnOIJRUZUMBUuhCBlhy2ODmqaalF5xJv_1NnoP27jmsIQY6BmqXWSdEzIGyirtF=w900-k-no" alt="The Ralphie&#x27;s Electricians team" loading="lazy">
   <div>
-    <h2>Get a quote</h2>
-    <p>Send the details and we'll get back to you. Prefer to talk? Call <a href="tel:+16173265350">(617) 326-5350</a>.</p>
+    <h2>Local, honest, on time.</h2>
+    <p>Ralphie&#x27;s Electricians has been wiring Greater Boston homes and businesses for over 30 years. Customers say the crew arrives on time, finds the real problem, and doesn&#x27;t sell repairs you don&#x27;t need.</p>
+    <div class="steps"><div><div><h3>Call or send the form</h3><p>Tell us what you need wired, fixed or installed.</p></div></div><div><div><h3>Clear quote</h3><p>A fair price before any work starts.</p></div></div><div><div><h3>Done clean</h3><p>Safe, code-compliant work, and we clean up.</p></div></div></div>
   </div>
+</div></section>
+
+<section class="pad area" id="area"><div class="w">
+  <div><h2>Where we work</h2><p>Offices in Newton and Walpole, serving Greater Boston.</p><div class="towns"><span>Newton</span><span>Walpole</span><span>Greater Boston</span></div></div>
+  <div class="pin"><svg viewBox="0 0 400 300" aria-hidden="true"><g stroke="rgba(255,255,255,.12)" stroke-width="1"><line x1="0" y1="0" x2="0" y2="300"/><line x1="40" y1="0" x2="40" y2="300"/><line x1="80" y1="0" x2="80" y2="300"/><line x1="120" y1="0" x2="120" y2="300"/><line x1="160" y1="0" x2="160" y2="300"/><line x1="200" y1="0" x2="200" y2="300"/><line x1="240" y1="0" x2="240" y2="300"/><line x1="280" y1="0" x2="280" y2="300"/><line x1="320" y1="0" x2="320" y2="300"/><line x1="360" y1="0" x2="360" y2="300"/><line x1="400" y1="0" x2="400" y2="300"/><line x1="0" y1="0" x2="400" y2="0"/><line x1="0" y1="40" x2="400" y2="40"/><line x1="0" y1="80" x2="400" y2="80"/><line x1="0" y1="120" x2="400" y2="120"/><line x1="0" y1="160" x2="400" y2="160"/><line x1="0" y1="200" x2="400" y2="200"/><line x1="0" y1="240" x2="400" y2="240"/><line x1="0" y1="280" x2="400" y2="280"/></g><circle cx="200" cy="150" r="110" fill="var(--copper)" opacity=".16"/><circle cx="200" cy="150" r="64" fill="var(--copper)" opacity=".24"/><path d="M200 92c-22 0-38 16-38 37 0 28 38 69 38 69s38-41 38-69c0-21-16-37-38-37z" fill="var(--copper)"/><circle cx="200" cy="129" r="13" fill="#fff"/><text x="200" y="232" text-anchor="middle" fill="#fff" font-family="Archivo,sans-serif" font-weight="800" font-size="22">Newton, MA</text></svg></div>
+</div></section>
+
+<section class="pad q2" id="quote"><div class="w">
+  <div><h2>Get a quote</h2><p>Send the details and we&#x27;ll get back to you with a quote.</p><a class="big" href="tel:+16173265350">(617) 326-5350</a></div>
   <form id="f">
     <label>Name<input id="n" required autocomplete="name"></label>
     <label>Phone<input id="p" type="tel" required autocomplete="tel"></label>
     <label>Town<input id="t"></label>
-    <label>What do you need?<select id="s"><option>Residential</option><option>Commercial</option><option>Industrial</option><option>EV charger</option><option>Repair</option><option>Other</option></select></label>
+    <label>What do you need?<select id="s"><option>Panel upgrade</option><option>EV charger</option><option>New circuit / outlet</option><option>Lighting</option><option>Repair / troubleshooting</option><option>Commercial</option><option>Other</option></select></label>
     <label class="full">Details<textarea id="m" rows="4" placeholder="What do you need done?"></textarea></label>
     <button class="full" type="submit">Send my request</button>
     <p id="ok" class="full" hidden>Preview only: once live, this goes straight to Ralphie&#x27;s Electricians's phone.</p>
   </form>
 </div></section>
 
-<footer><div class="w"><span>Ralphie&#x27;s Electricians · Newton &amp; Walpole, MA</span><a href="tel:+16173265350">(617) 326-5350</a></div></footer>
-<a class="mcall" href="tel:+16173265350">Call for a free estimate</a>
+<footer class="ft"><div class="w"><span>Ralphie&#x27;s Electricians · Newton &amp; Walpole, MA</span><a href="tel:+16173265350">(617) 326-5350</a></div></footer>
+<a class="mcall" href="tel:+16173265350">Call (617) 326-5350</a>
 <script>document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();document.getElementById('ok').hidden=false;});</script>
 </body>
 </html>
