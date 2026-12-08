@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Peresunko Construction · Decks, Siding &amp; Roofing in Plymouth</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--slate:#24402a;--slate2:#34573b;--copper:#c08a2b;--clap:#f5f4ec;--brick:#8a4b2b;--sky:#e3ead9;--ink:#18261b}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--clap);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:Archivo,sans-serif;font-stretch:82%;line-height:1;margin:0;letter-spacing:-.015em}
+.w{max-width:1200px;margin:0 auto;padding:0 max(5vw,18px)}
+.note{background:#000;color:#bbb;font-size:12.5px;text-align:center;padding:6px 16px}
+.top{position:sticky;top:0;z-index:20;background:var(--slate);color:#fff;box-shadow:0 1px 0 rgba(255,255,255,.08)}
+.top .w{display:flex;align-items:center;justify-content:space-between;gap:18px;height:70px}
+.logo{font-family:Archivo;font-stretch:70%;font-weight:900;font-size:28px;letter-spacing:.01em;text-decoration:none;line-height:1}
+.logo span{color:var(--copper)}
+.nav{display:flex;gap:26px;font-weight:500;font-size:15px}
+.nav a{text-decoration:none;opacity:.85}.nav a:hover{opacity:1}
+.call{background:var(--copper);color:#fff;text-decoration:none;font-weight:600;padding:12px 18px;border-radius:8px;white-space:nowrap;display:flex;gap:8px;align-items:center}
+.call svg{width:18px;height:18px}
+/* hero */
+.hero{background:var(--slate);color:#fff;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:90px;background:var(--clap)}
+.hero .w{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;padding-top:clamp(44px,7vw,90px);position:relative;z-index:1}
+.badge{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);padding:8px 14px 8px 10px;border-radius:40px;font-size:14px;font-weight:500}
+.badge .g{width:22px;height:22px;border-radius:50%;background:#fff;display:grid;place-items:center}
+.stars{color:#fbbc04;letter-spacing:1px}
+.hero h1{font-size:clamp(44px,6.4vw,86px);font-weight:850;margin:22px 0 20px}
+.hero h1 em{font-style:normal;color:var(--copper)}
+.hero p.lead{font-size:19px;color:rgba(255,255,255,.82);max-width:32em;margin:0 0 30px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:16px 24px;border-radius:9px;font-weight:600;text-decoration:none;font-size:16px}
+.btn.cu{background:var(--copper);color:#fff;box-shadow:0 10px 24px -10px var(--copper)}
+.btn.ol{border:1.5px solid rgba(255,255,255,.4);color:#fff}
+.facts{display:flex;flex-wrap:wrap;gap:10px 26px;margin:34px 0 0;padding:0;list-style:none;font-size:14.5px;color:rgba(255,255,255,.78)}
+.facts li::before{content:"✓";color:var(--copper);font-weight:700;margin-right:7px}
+.shot{position:relative;padding-bottom:30px}
+.shot img{width:100%;aspect-ratio:4/4.4;object-fit:cover;border-radius:16px;box-shadow:0 30px 60px -20px rgba(0,0,0,.6)}
+.shot .q{position:absolute;left:-34px;bottom:0;max-width:330px;background:#fff;color:var(--ink);border-radius:12px;padding:16px 18px;box-shadow:0 20px 40px -12px rgba(0,0,0,.35);font-size:14.5px;line-height:1.45}
+.shot .q b{display:block;margin-top:8px;font-size:13px;color:#5b6670;font-weight:600}
+.shot .q .stars{font-size:14px}
+/* trust bar */
+.trust{position:relative;z-index:2}
+.trust .w>div{background:#fff;border-radius:14px;box-shadow:0 14px 40px -18px rgba(0,0,0,.25);display:grid;grid-template-columns:repeat(4,1fr);margin-top:-10px}
+.trust .t{padding:22px 24px;border-left:1px solid #edf0f2}
+.trust .t:first-child{border-left:0}
+.trust b{display:block;font-family:Archivo;font-stretch:80%;font-size:32px;color:var(--slate);line-height:1.05}
+.trust span{font-size:14px;color:#5b6670}
+/* sections */
+section.pad{padding:96px 0}
+.hd{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:38px}
+.hd h2{font-size:clamp(36px,4.6vw,58px);font-weight:800;color:var(--slate);max-width:14em}
+.hd p{max-width:30em;color:#56626b;margin:0}
+.sv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.sv article{background:#fff;border-radius:14px;overflow:hidden;border:1px solid #e6e9ec;display:flex;flex-direction:column}
+.sv img{aspect-ratio:4/3;object-fit:cover;width:100%;background:var(--sky)}
+.sv div{padding:20px 22px 24px}
+.sv h3{font-size:25px;font-weight:800;color:var(--slate);margin-bottom:8px}
+.sv p{margin:0;color:#56626b;font-size:15.5px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.chips span{background:#fff;border:1px solid #e1e5e8;border-radius:40px;padding:9px 16px;font-weight:500;font-size:15px}
+/* work gallery */
+.work{background:var(--ink);color:#fff}
+.work .hd h2{color:#fff}.work .hd p{color:rgba(255,255,255,.7)}
+.mason{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.mason img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:10px;background:#222}
+.mason img:first-child{grid-column:span 2;grid-row:span 2}
+/* reviews */
+.revs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.rv{background:#fff;border-radius:14px;padding:26px 24px;border:1px solid #e6e9ec;display:flex;flex-direction:column;gap:14px}
+.rv p{margin:0;font-size:16px;line-height:1.55}
+.rv footer{display:flex;align-items:center;gap:12px;margin-top:auto;font-weight:600;font-size:15px}
+.rv .av{width:38px;height:38px;border-radius:50%;background:var(--slate);color:#fff;display:grid;place-items:center;font-family:Archivo;font-weight:800}
+.rv small{display:block;font-weight:400;color:#6b767e;font-size:13px}
+.allrev{margin-top:26px;font-weight:600}
+/* about */
+.about .w{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center}
+.about img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:16px}
+.about h2{font-size:clamp(34px,4.4vw,54px);font-weight:800;color:var(--slate);margin-bottom:20px}
+.about p{color:#45515a;font-size:17.5px}
+.steps{display:grid;gap:18px;margin-top:28px;counter-reset:s}
+.steps div{display:grid;grid-template-columns:44px 1fr;gap:16px;align-items:start;counter-increment:s}
+.steps div::before{content:counter(s);width:44px;height:44px;border-radius:50%;background:var(--copper);color:#fff;display:grid;place-items:center;font-family:Archivo;font-weight:800;font-size:20px}
+.steps h3{font-size:22px;color:var(--slate);margin:4px 0 4px}
+.steps p{margin:0;color:#56626b;font-size:15.5px}
+/* area */
+.area{background:var(--sky)}
+.area .w{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.area h2{font-size:clamp(34px,4.4vw,54px);font-weight:800;color:var(--slate);margin-bottom:16px}
+.towns{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}
+.towns span{background:#fff;padding:9px 15px;border-radius:40px;font-weight:600;color:var(--slate2);font-size:15px}
+.pin{aspect-ratio:1.3;border-radius:16px;background:var(--slate);position:relative;overflow:hidden;display:grid;place-items:center}
+.pin svg{width:100%;height:100%}
+/* quote */
+.q2{background:var(--slate);color:#fff}
+.q2 .w{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:center}
+.q2 h2{font-size:clamp(38px,5vw,64px);font-weight:850;margin-bottom:18px}
+.q2 p{color:rgba(255,255,255,.8);font-size:18px}
+.q2 .big{font-family:Archivo;font-stretch:80%;font-size:40px;font-weight:800;text-decoration:none;color:#fff;display:inline-block;margin-top:10px}
+form{display:grid;grid-template-columns:1fr 1fr;gap:14px;background:#fff;color:var(--ink);padding:30px;border-radius:16px}
+label{display:grid;gap:6px;font-weight:600;font-size:14px}
+input,select,textarea{font:16px Inter,sans-serif;padding:13px;border:1px solid #cfd5da;border-radius:8px;background:#fff;color:var(--ink)}
+.full{grid-column:1/-1}
+button{font:600 17px Inter,sans-serif;background:var(--copper);color:#fff;border:0;border-radius:9px;padding:16px;cursor:pointer}
+#ok{color:var(--brick);font-weight:600;margin:0}
+footer.ft{background:#000;color:#9aa4ab;padding:36px 0;font-size:14.5px}
+footer.ft .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px}
+.mcall{display:none}
+:focus-visible{outline:3px solid var(--copper);outline-offset:2px}
+@media(max-width:900px){
+ .nav{display:none}
+ .hero .w,.about .w,.area .w,.q2 .w{grid-template-columns:1fr}
+ .shot .q{left:12px;right:12px;max-width:none}
+ .trust .w>div{grid-template-columns:1fr 1fr}
+ .trust .t:nth-child(3){border-left:0}
+ .trust .t{border-top:1px solid #edf0f2}
+ .sv,.revs{grid-template-columns:1fr}
+ .mason{grid-template-columns:1fr 1fr}
+ .trust{margin-top:24px}
+ .hd{display:block}.hd p{margin-top:12px}
+ form{grid-template-columns:1fr}
+ .top .call span{display:none}
+ .mcall{display:block;position:fixed;left:12px;right:12px;bottom:12px;z-index:30;text-align:center;background:var(--copper);color:#fff;font-weight:700;padding:16px;border-radius:10px;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+ body{padding-bottom:84px}
+ section.pad{padding:70px 0}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="note">Free redesign preview made for Peresunko Construction by Bader. Not live, not indexed.</div>
+<header class="top"><div class="w">
+  <a class="logo" href="#">PERESUNKO<span> CONSTRUCTION</span></a>
+  <nav class="nav"><a href="#services">Services</a><a href="#work">Our work</a><a href="#reviews">Reviews</a><a href="#area">Service area</a></nav>
+  <a class="call" href="tel:+17743436734"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg><span>(774) 343-6734</span></a>
+</div></header>
+
+<section class="hero"><div class="w">
+  <div>
+    <span class="badge"><span class="g"><svg width="14" height="14" viewBox="0 0 48 48"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3A12 12 0 1 1 24 12c3 0 5.8 1.1 7.9 3l5.7-5.7A20 20 0 1 0 44 24c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8A12 12 0 0 1 24 12c3 0 5.8 1.1 7.9 3l5.7-5.7A20 20 0 0 0 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2A12 12 0 0 1 12.7 28l-6.5 5A20 20 0 0 0 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3a12 12 0 0 1-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg></span><span class="stars">★★★★★</span> 5.0 from 21 Google reviews</span>
+    <h1>Decks and siding <em>built by a perfectionist.</em></h1>
+    <p class="lead">Custom decks, composite resurfacing, railings and stairs, siding, roofing and outdoor structures. Owner Sergei on every job, based in Plymouth.</p>
+    <div class="btns"><a class="btn cu" href="#quote">Get a free estimate</a><a class="btn ol" href="tel:+17743436734">Call (774) 343-6734</a></div>
+    <ul class="facts"><li>Owner on every job</li><li>Licensed &amp; insured</li><li>Composite &amp; wood decks</li></ul>
+  </div>
+  <div class="shot">
+    <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9ReCjK5ll3KibF0daUYE8iqS0P90lJCr06mvrO5IcA5Nvic6iy6wV5RnFH9Q2BZ2qKfwsyZiSWNqqBfHpJ0xX6lDSG2DICJYvWIkuwjpKj4V-lyV1Xnk7lhS3aSb6xkm2KrOPz1G_vTsp4=w1100-k-no" alt="Peresunko Construction">
+    <div class="q"><span class="stars">★★★★★</span><br>“Sergei is a perfectionist and does outstanding work. He is thorough, a stickler for detail.”<b>Eric Hubacher, Google review</b></div>
+  </div>
+</div></section>
+
+<div class="trust"><div class="w"><div><div class="t"><b>5.0 ★</b><span>Google rating</span></div><div class="t"><b>21</b><span>Google reviews</span></div><div class="t"><b>Every job</b><span>Owner on site</span></div><div class="t"><b>Plymouth</b><span>Locally based</span></div></div></div></div>
+
+<section class="pad" id="services"><div class="w">
+  <div class="hd"><h2>Outdoor spaces, built to last.</h2><p>Sergei shows up when he says he will, keeps the site clean, and sweats every detail.</p></div>
+  <div class="sv"><article><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S_7BqTGW6nJGDqZ3KZzI0k9gtK93ydJpuoW2RsXeB_AQbomdh9uslTq3NDinbQNYhMBd2JtNuc2vutsretvtH1S4aelBFs-uMQdK0LwQt1kC0z8vFjlMRH5PkBqbj_-3jx-4akGfKgK3Kl=w800-k-no" alt="Decks &amp; stairs" loading="lazy"><div><h3>Decks &amp; stairs</h3><p>New decks, composite resurfacing, custom angled stairs and railings.</p></div></article><article><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q4ZyETVIlU4tiauzXUg5LsEvZKorWfdd2sEQfYU2XQlNqsBs4zvot1ukz6Lxa13D1jNDLTZgkb_9JjmT_jA3ZmrEH-cJEXBi3Dhz8SyADRlsBXAkD71VJOWTETjAHN93nIef13LQ=w800-k-no" alt="Siding &amp; roofing" loading="lazy"><div><h3>Siding &amp; roofing</h3><p>Siding and roofing that make the whole house look new.</p></div></article><article><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QUgYi26Z-Ez4CGtV6lpRTrQHrkV5FUYa39y5bGj3gSs5YlgzLwJzzEG0cma3iz5A5nGiUojdqJ5KBKntvirNhNGTIduD5NT7W_QMNWIwlPYu-Oc24bSGAA9vbmkxswX4AokhXP=w800-k-no" alt="Pavilions &amp; gazebos" loading="lazy"><div><h3>Pavilions &amp; gazebos</h3><p>Covered outdoor structures for the backyard.</p></div></article></div>
+  <div class="chips"><span>New decks</span><span>Composite resurfacing</span><span>Railings &amp; stairs</span><span>Siding</span><span>Roofing</span><span>Pavilions</span><span>Gazebos</span><span>Repairs</span></div>
+</div></section>
+
+<section class="pad work" id="work"><div class="w">
+  <div class="hd"><h2>Real jobs, real photos.</h2><p>Recent work from Peresunko Construction.</p></div>
+  <div class="mason"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SJSaIZIYtCYDf6Pg9q4heio_Ne7KFMVk8AnWSYNfEnwxx6OfAi3Qx_2VnfFUW-BtnHNxqjw2IF59-k-EEeag0QBhNzAa2OCwFattD9scPcwAx1E5bueVUq777JomkXeAPdqT49qg=w800-k-no" alt="Job by Peresunko Construction" loading="lazy"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q8n6Iq4a65ehAtHQeYcN56tYSARiL4txO6KShudU4FWMgjw0AlNnk_WwihmotHg5iMD11u2hmQWSgmh77_td-HIfUltg6efh20kOSSZlEnDN8Q6jDuE28Hl0vyQCHtWrzD2mwXPA=w800-k-no" alt="Job by Peresunko Construction" loading="lazy"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Qv3yF_Pi7G4riX6cxlu0hBn3RKayRcE54NhFIeSigg0TzK8fYwI5y3YZDLHy6RVxWDuGU5UHWBw7dlGJsRozTkFamKiDKNQwVWn4b_PldsIZyi34c1b3QHxpDe0NWAFQ7lzg7H8CABDatm=w800-k-no" alt="Job by Peresunko Construction" loading="lazy"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S_7BqTGW6nJGDqZ3KZzI0k9gtK93ydJpuoW2RsXeB_AQbomdh9uslTq3NDinbQNYhMBd2JtNuc2vutsretvtH1S4aelBFs-uMQdK0LwQt1kC0z8vFjlMRH5PkBqbj_-3jx-4akGfKgK3Kl=w800-k-no" alt="Job by Peresunko Construction" loading="lazy"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QUgYi26Z-Ez4CGtV6lpRTrQHrkV5FUYa39y5bGj3gSs5YlgzLwJzzEG0cma3iz5A5nGiUojdqJ5KBKntvirNhNGTIduD5NT7W_QMNWIwlPYu-Oc24bSGAA9vbmkxswX4AokhXP=w800-k-no" alt="Job by Peresunko Construction" loading="lazy"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q4ZyETVIlU4tiauzXUg5LsEvZKorWfdd2sEQfYU2XQlNqsBs4zvot1ukz6Lxa13D1jNDLTZgkb_9JjmT_jA3ZmrEH-cJEXBi3Dhz8SyADRlsBXAkD71VJOWTETjAHN93nIef13LQ=w800-k-no" alt="Job by Peresunko Construction" loading="lazy"></div>
+</div></section>
+
+<section class="pad" id="reviews"><div class="w">
+  <div class="hd"><h2>21 neighbors gave us 5.0 stars.</h2><p>A few of the reviews, word for word from Google.</p></div>
+  <div class="revs"><div class="rv"><span class="stars">★★★★★</span><p>“Hired Peresunko Construction to restore our large deck — full replacement of the boards, steps, and risers — and couldn&#x27;t be happier with the results. Sergei and his team showed up when they said they would, finished the job on time”</p><footer><span class="av">M</span><span>Michael Burke<small>Google review</small></span></footer></div><div class="rv"><span class="stars">★★★★★</span><p>“Peresunko Construction (Sergei) has just completed several projects for us, and the attention to detail is of unusually high quality.”</p><footer><span class="av">R</span><span>Robert Fournier<small>Google review</small></span></footer></div><div class="rv"><span class="stars">★★★★★</span><p>“Sergei&#x27;s workmanship is top notch. The entire deck, including the custom angled stairs, looks fantastic.”</p><footer><span class="av">J</span><span>Jim Gillis<small>Google review</small></span></footer></div><div class="rv"><span class="stars">★★★★★</span><p>“Sergei has done various projects and jobs for me from siding two houses to replacing wood decking and railings with composite products. He is timely, efficient and his craftsmanship is excellent.”</p><footer><span class="av">M</span><span>Michael Ciccone<small>Google review</small></span></footer></div><div class="rv"><span class="stars">★★★★★</span><p>“Sergei, the owner displayed exceptional professionalism and craftsmanship. From the moment I contacted him for a roofing project, his communication was prompt and thorough.”</p><footer><span class="av">D</span><span>Diane Aiello<small>Google review</small></span></footer></div><div class="rv"><span class="stars">★★★★★</span><p>“Sergei just completed a deck project for us. He showed up to work when he said he would, worked diligently during the two days on the job, and demonstrated expertise in all aspects of the project.”</p><footer><span class="av">M</span><span>Matteo A Bisceglia, Jr.<small>Google review</small></span></footer></div></div>
+  <p class="allrev"><a href="https://www.google.com/search?q=Peresunko+Construction+Plymouth+reviews">Read all 21 reviews on Google</a></p>
+</div></section>
+
+<section class="pad about"><div class="w">
+  <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S0lUZbNZDf4nGsNsW6ns3KPbjo7IMga7122AUvy742sh9UbUqZfL5bsTVMaB7NkLItfo7VUMEgXQsc7OG4_dNciQHJiwToq91rxPWE2Aee5wiU3-HhW1N43yvwzhgaqPxHRF_2=w900-k-no" alt="The Peresunko Construction team" loading="lazy">
+  <div>
+    <h2>Sergei sweats the details.</h2>
+    <p>Peresunko Construction is Sergei&#x27;s company, based in Plymouth. One reviewer, an architect with 40 years on job sites, called his attention to detail a rarity.</p>
+    <div class="steps"><div><div><h3>Free estimate</h3><p>Sergei looks at the project and gives you a clear price.</p></div></div><div><div><h3>On time</h3><p>He shows up when he says he will.</p></div></div><div><div><h3>Clean finish</h3><p>Detail-perfect work and a clean site.</p></div></div></div>
+  </div>
+</div></section>
+
+<section class="pad area" id="area"><div class="w">
+  <div><h2>Where we work</h2><p>Based in Plymouth, serving the South Shore.</p><div class="towns"><span>Plymouth</span><span>South Shore</span></div></div>
+  <div class="pin"><svg viewBox="0 0 400 300" aria-hidden="true"><g stroke="rgba(255,255,255,.12)" stroke-width="1"><line x1="0" y1="0" x2="0" y2="300"/><line x1="40" y1="0" x2="40" y2="300"/><line x1="80" y1="0" x2="80" y2="300"/><line x1="120" y1="0" x2="120" y2="300"/><line x1="160" y1="0" x2="160" y2="300"/><line x1="200" y1="0" x2="200" y2="300"/><line x1="240" y1="0" x2="240" y2="300"/><line x1="280" y1="0" x2="280" y2="300"/><line x1="320" y1="0" x2="320" y2="300"/><line x1="360" y1="0" x2="360" y2="300"/><line x1="400" y1="0" x2="400" y2="300"/><line x1="0" y1="0" x2="400" y2="0"/><line x1="0" y1="40" x2="400" y2="40"/><line x1="0" y1="80" x2="400" y2="80"/><line x1="0" y1="120" x2="400" y2="120"/><line x1="0" y1="160" x2="400" y2="160"/><line x1="0" y1="200" x2="400" y2="200"/><line x1="0" y1="240" x2="400" y2="240"/><line x1="0" y1="280" x2="400" y2="280"/></g><circle cx="200" cy="150" r="110" fill="var(--copper)" opacity=".16"/><circle cx="200" cy="150" r="64" fill="var(--copper)" opacity=".24"/><path d="M200 92c-22 0-38 16-38 37 0 28 38 69 38 69s38-41 38-69c0-21-16-37-38-37z" fill="var(--copper)"/><circle cx="200" cy="129" r="13" fill="#fff"/><text x="200" y="232" text-anchor="middle" fill="#fff" font-family="Archivo,sans-serif" font-weight="800" font-size="22">Plymouth, MA</text></svg></div>
+</div></section>
+
+<section class="pad q2" id="quote"><div class="w">
+  <div><h2>Get a free estimate</h2><p>Tell us about the project and Sergei will get back to you.</p><a class="big" href="tel:+17743436734">(774) 343-6734</a></div>
+  <form id="f">
+    <label>Name<input id="n" required autocomplete="name"></label>
+    <label>Phone<input id="p" type="tel" required autocomplete="tel"></label>
+    <label>Town<input id="t"></label>
+    <label>What do you need?<select id="s"><option>New deck</option><option>Deck resurfacing</option><option>Railings &amp; stairs</option><option>Siding</option><option>Roofing</option><option>Pavilion or gazebo</option><option>Other</option></select></label>
+    <label class="full">Details<textarea id="m" rows="4" placeholder="Tell us about the project"></textarea></label>
+    <button class="full" type="submit">Send my request</button>
+    <p id="ok" class="full" hidden>Preview only: once live, this goes straight to Peresunko Construction's phone.</p>
+  </form>
+</div></section>
+
+<footer class="ft"><div class="w"><span>Peresunko Construction · Plymouth, MA</span><a href="tel:+17743436734">(774) 343-6734</a></div></footer>
+<a class="mcall" href="tel:+17743436734">Call (774) 343-6734</a>
+<script>document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();document.getElementById('ok').hidden=false;});</script>
+</body>
+</html>
